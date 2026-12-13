@@ -42,3 +42,8 @@ Route::middleware('auth')->group(function () {
 });
 
 require __DIR__.'/auth.php';
+
+// Endpoint API untuk praktikum deployment
+Route::get('/api/mahasiswa', function () {
+    return Mahasiswa::all();
+});
